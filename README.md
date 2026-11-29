@@ -106,7 +106,7 @@ Authorization: _your-jwt-token_
 
 ## 📑 API Endpoints
 
-Please use swagger to see the API Endpoints, some endpoints you must be an Admin to acess, the default admin is "email: dionclei2@gmail.com, password: ILoveDotNet"
+Please use swagger to see the API Endpoints, some endpoints you must be an Admin
 
 ## 📜Author
 
